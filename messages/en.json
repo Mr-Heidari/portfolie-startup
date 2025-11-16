@@ -1,0 +1,1473 @@
+{
+  "Common": {
+    "navigation": {
+      "home": "Home",
+      "about": "About Us",
+      "portfolio": "Portfolio",
+      "services": "Services",
+      "process": "Process",
+      "blog": "Blog",
+      "pricing": "Pricing",
+      "contact": "Contact"
+    },
+    "servicesDropdown": {
+      "mvp_name": "MVP Development",
+      "mvp_desc": "Rapid implementation of initial product",
+      "design_name": "UI/UX Design",
+      "design_desc": "Professional user experience",
+      "web_name": "Web Application Development",
+      "web_desc": "Building modern applications",
+      "consulting_name": "Technical Consulting",
+      "consulting_desc": "Startup-focused expert consulting"
+    },
+    "cta": {
+      "logo_subtitle": "Startup Studio",
+      "phone_contact": "Quick Contact",
+      "free_consultation": "Free Consultation",
+      "whatsapp": "Telegram"
+    }
+  },
+  "projects": {
+    "completed": "Completed",
+    "inProgress": "In Progress",
+    "keyResults": "Key Results",
+    "challenge": "Challenge",
+    "caseStudy": "Case Study",
+    "techStack": "Technologies",
+    "duration": "Duration",
+    "teamSize": "Team Size",
+    "client": "Client",
+    "viewDetails": "View Details",
+    "viewProject": "View Project",
+    "moreTech": "More {count}",
+    "months": "months",
+    "days": "days",
+    "weeks": "weeks"
+  },
+  "HomePage": {
+    "Metadata": {
+      "title": "TechStudio - Software Development & Startup Launch",
+      "description": "TechStudio expert team - MVP development, web application design and launching startups with high quality and fast delivery",
+      "keywords": "software development, startup, MVP, web design, programming, Next.js, React",
+      "ogTitle": "TechStudio - Software Development",
+      "ogDescription": "MVP development and startup launch with high quality"
+    },
+    "Hero": {
+      "badge": "Expertise in startup product development",
+      "title": {
+        "line1": "Launch your",
+        "line2": "startup faster"
+      },
+      "description": "We <highlight>develop your MVP in 4-8 weeks</highlight> and smooth the path of your product growth with continuous support.",
+      "buttons": {
+        "liveDemo": "Request Live Demo",
+        "viewPortfolio": "View Portfolio"
+      },
+      "stats": [
+        {
+          "number": "50+",
+          "label": "Successful Projects",
+          "color": "text-blue-600",
+          "bgColor": "bg-blue-100"
+        },
+        {
+          "number": "4-8",
+          "label": "Weeks to Deliver MVP",
+          "color": "text-purple-600",
+          "bgColor": "bg-purple-100"
+        },
+        {
+          "number": "95%",
+          "label": "Customer Satisfaction",
+          "color": "text-green-600",
+          "bgColor": "bg-green-100"
+        }
+      ],
+      "slides": [
+        {
+          "id": 1,
+          "title": "Design & Development",
+          "description": "Implementing modern UI and excellent UX",
+          "image": "/images/development-process-1.jpg",
+          "color": "from-blue-600 to-purple-600",
+          "icon": "Zap"
+        },
+        {
+          "id": 2,
+          "title": "Testing & QA",
+          "description": "Thorough performance checks and bug fixes",
+          "image": "/images/development-process-2.jpg",
+          "color": "from-green-600 to-blue-600",
+          "icon": "Target"
+        },
+        {
+          "id": 3,
+          "title": "Launch & Deployment",
+          "description": "Deployment to production environment",
+          "image": "/images/development-process-3.jpg",
+          "color": "from-purple-600 to-pink-600",
+          "icon": "Rocket"
+        },
+        {
+          "id": 4,
+          "title": "Support & Growth",
+          "description": "Continuous support and feature development",
+          "image": "/images/development-process-4.jpg",
+          "color": "from-orange-600 to-red-600",
+          "icon": "Users"
+        }
+      ],
+      "slider": {
+        "step": "Step {current} of {total}"
+      }
+    },
+    "Projects": {
+      "title": "Highlighted Projects",
+      "subtitle": "Projects we successfully delivered and produced measurable results for our clients",
+      "viewAllButton": "View All Projects",
+      "listAriaLabel": "List of highlighted projects"
+    },
+    "ProjectsData": {
+      "featured": [
+        {
+          "id": 1,
+          "title": "Mehrab Comprehensive Customer Services System",
+          "description": "An integrated platform for managing customer services for provincial water organizations",
+          "challenge": "Need for a unified system to manage 15,000 users across different provinces with advanced reporting and data analysis capabilities",
+          "solution": "Developed a comprehensive system with modern microservice architecture, advanced UI and real-time reporting for optimized customer service management",
+          "results": [
+            "Support for 15,000 active users in the system",
+            "60% reduction in request processing time",
+            "40% increase in customer satisfaction",
+            "70% improvement in reporting and data accuracy"
+          ],
+          "tech": [
+            "Next.js",
+            "TypeScript",
+            "React",
+            "Node.js",
+            "PostgreSQL",
+            "Redis",
+            "Docker",
+            "Kubernetes",
+            "Microservices",
+            "Tailwind CSS",
+            "Shadcn/ui"
+          ],
+          "image": "/Cartable2.png",
+          "link": "/portfolio/mehrab",
+          "category": "fullstack",
+          "duration": "6 months",
+          "teamSize": "8 people",
+          "client": "Provincial water organizations",
+          "status": "Completed and in production"
+        },
+        {
+          "id": 2,
+          "title": "Hamavard Comprehensive Sports Platform",
+          "description": "A complete digital ecosystem to transform the country's sports industry",
+          "challenge": "Lack of a unified platform to manage the entire sports lifecycle including federations, athletes, club owners and revenue systems",
+          "solution": "Designed and developed a comprehensive sports ecosystem with club management, facility booking, online store, financial system and advanced auditing",
+          "results": [
+            "Full coverage of the sports management lifecycle",
+            "Created a sustainable revenue system for stakeholders",
+            "50% reduction in club operational costs",
+            "30% increase in athlete engagement with the platform"
+          ],
+          "tech": [
+            "Next.js",
+            "React",
+            "Flutter",
+            "ASP.NET Core",
+            "SQL Server",
+            "Redis",
+            "SignalR",
+            "Docker",
+            "Microservices Architecture"
+          ],
+          "image": "/hamavard.jpg",
+          "link": "/portfolio/hamavard",
+          "category": "fullstack",
+          "duration": "4 months",
+          "teamSize": "6 people",
+          "client": "Hamavard sports startup",
+          "status": "Development completed and ready to launch"
+        },
+        {
+          "id": 3,
+          "title": "Kasbran Automotive Service Platform",
+          "description": "A comprehensive car service management system for mechanics and car owners",
+          "challenge": "No unified platform for managing customers, service records, auditing and reporting in the automotive service industry",
+          "solution": "Implemented an intelligent platform with customer management, service tracking, advanced auditing and real-time reporting to improve service quality",
+          "results": [
+            "Easier management of customers and services",
+            "40% reduction in auditing errors",
+            "25% increase in customer satisfaction",
+            "35% optimization of mechanics' workflows"
+          ],
+          "tech": [
+            "Flutter",
+            "React",
+            "Next.js",
+            "ASP.NET Core",
+            "SQL Server",
+            "Redis",
+            "Firebase",
+            "Docker"
+          ],
+          "image": "/kasbrun.jpg",
+          "link": "/portfolio/kasbran",
+          "category": "fullstack",
+          "duration": "5 months",
+          "teamSize": "5 people",
+          "client": "Kasbran automotive services startup",
+          "status": "Warm testing and preparation for launch"
+        },
+        {
+          "id": 4,
+          "title": "StudyLoop Online Learning Platform",
+          "description": "Advanced LMS platform for international online education",
+          "challenge": "Need to design a modern and user-friendly UI for a complex online learning system supporting diverse courses",
+          "solution": "Professional UX/UI design focused on optimized user experience, intuitive navigation system and responsive UI across devices",
+          "results": [
+            "50% improvement in user experience compared to previous version",
+            "30% reduction in onboarding time for new users",
+            "25% increase in user engagement with educational content",
+            "95% user satisfaction with the new design"
+          ],
+          "tech": [
+            "Figma",
+            "Adobe XD",
+            "Prototyping",
+            "User Research",
+            "UI/UX Design",
+            "Design System"
+          ],
+          "image": "/studyloop2.png",
+          "link": "/portfolio/studyloop",
+          "category": "uiux",
+          "duration": "2 months",
+          "teamSize": "2 people",
+          "client": "International online education project",
+          "status": "Design completed and handed over to development team"
+        }
+      ]
+    },
+    "Clients": {
+      "title": "Our Clients",
+      "subtitle": "Companies and startups that trusted us",
+      "listAriaLabel": "Client list",
+      "list": [
+        {
+          "name": "Digikala",
+          "logo": "DC"
+        },
+        {
+          "name": "Snapp",
+          "logo": "SN"
+        },
+        {
+          "name": "Bamilo",
+          "logo": "BM"
+        },
+        {
+          "name": "Cafe Bazaar",
+          "logo": "CB"
+        },
+        {
+          "name": "Irancell",
+          "logo": "IS"
+        },
+        {
+          "name": "Hamrah Aval",
+          "logo": "H1"
+        }
+      ]
+    },
+    "Testimonials": {
+      "title": "Customer Testimonials",
+      "subtitle": "Experience of working with TechStudio from our clients' perspective",
+      "listAriaLabel": "Testimonials list",
+      "ratingAriaLabel": "Rating {rating} out of 5",
+      "avatarAlt": "{name}'s photo",
+      "list": [
+        {
+          "name": "Ali Ahmadi",
+          "role": "CEO of a tech startup",
+          "content": "The TechStudio team developed our MVP with speed and high quality. Within 3 months we were able to launch our product to the market.",
+          "rating": 5,
+          "avatar": "/lz233-gqXzHQYdzuc-unsplash.jpg"
+        },
+        {
+          "name": "Sara Moradi",
+          "role": "Founder of a fintech startup",
+          "content": "The code quality and attention to detail in our project were outstanding. They also provided excellent post-delivery support.",
+          "rating": 5,
+          "avatar": "/lz233-gqXzHQYdzuc-unsplash.jpg"
+        },
+        {
+          "name": "Mohammad Karimi",
+          "role": "Product Manager",
+          "content": "Their deep understanding of startup needs and practical solutions helped us reach our goals.",
+          "rating": 5,
+          "avatar": "/lz233-gqXzHQYdzuc-unsplash.jpg"
+        }
+      ]
+    },
+    "CTA": {
+      "title": "Ready to start your next project?",
+      "subtitle": "Contact us now and get a free consultation",
+      "freeConsultationButton": "Free Consultation",
+      "whatsappButton": "Chat on Telegram",
+      "benefitsAriaLabel": "Consultation benefits",
+      "benefit1": "Free consultation",
+      "benefit2": "Expert analysis",
+      "benefit3": "Full support"
+    }
+  },
+  "Footer": {
+    "companyDescription": "We specialize in building digital products for startups and early-stage businesses.",
+    "socialLinks": [
+      {
+        "icon": "MessageCircle",
+        "href": "[https://t.me/Mr_Founder1](https://t.me/Mr_Founder1)",
+        "color": "hover:bg-green-500",
+        "label": "Telegram"
+      },
+      {
+        "icon": "Phone",
+        "href": "tel:+989152399231",
+        "color": "hover:bg-blue-500",
+        "label": "Call"
+      },
+      {
+        "icon": "Mail",
+        "href": "mailto:info@techstudio.com",
+        "color": "hover:bg-purple-500",
+        "label": "Email"
+      }
+    ],
+    "quickLinks": {
+      "title": "Quick Links",
+      "links": [
+        {
+          "name": "Portfolio",
+          "href": "/portfolio"
+        },
+        {
+          "name": "Our Services",
+          "href": "/services"
+        },
+        {
+          "name": "About Us",
+          "href": "/about"
+        },
+        {
+          "name": "Process",
+          "href": "/process"
+        }
+      ]
+    },
+    "services": {
+      "links": [
+        {
+          "name": "MVP Development",
+          "href": "/services/mvp"
+        },
+        {
+          "name": "Landing Design",
+          "href": "/services/landing"
+        },
+        {
+          "name": "Full Product Development",
+          "href": "/services/full-product"
+        },
+        {
+          "name": "Support",
+          "href": "/services/support"
+        }
+      ]
+    },
+    "contactInfo": {
+      "title": "Contact Information",
+      "items": [
+        {
+          "icon": "Phone",
+          "text": "+989152399231",
+          "href": "tel:+989152399231"
+        },
+        {
+          "icon": "Mail",
+          "text": "[info@techstudio.com](mailto:info@techstudio.com)",
+          "href": "mailto:info@techstudio.com"
+        },
+        {
+          "icon": "MapPin",
+          "text": "Mashhad, Iran",
+          "href": "#"
+        }
+      ]
+    },
+    "copyright": "© 2024 TechStudio. All rights reserved.",
+    "legalLinks": [
+      {
+        "name": "Privacy Policy",
+        "href": "/privacy"
+      },
+      {
+        "name": "Terms of Use",
+        "href": "/terms"
+      },
+      {
+        "name": "Cookies",
+        "href": "/cookies"
+      }
+    ]
+  },
+  "AboutPage": {
+    "header": {
+      "backButton": "Back to Home",
+      "badge": "TechStudio Expert Team",
+      "title": {
+        "line1": "About Us",
+        "line2": "The Team Behind the Success"
+      },
+      "description": "We are a group of passionate experts who combine technology and creativity to build digital products that transform people's lives.",
+      "stats": [
+        {
+          "number": "50+",
+          "label": "Successful Projects",
+          "color": "text-blue-600"
+        },
+        {
+          "number": "10+",
+          "label": "Years of Experience",
+          "color": "text-purple-600"
+        },
+        {
+          "number": "98%",
+          "label": "Customer Satisfaction",
+          "color": "text-green-600"
+        },
+        {
+          "number": "10",
+          "label": "Experts",
+          "color": "text-orange-600"
+        }
+      ]
+    },
+    "story": {
+      "badge": "Our Story",
+      "title": "From a simple idea to an expert team",
+      "description": {
+        "line1": "TechStudio started in 1400 with a simple mission: to build digital products that are truly useful for people. We believe technology should simplify life, not complicate it.",
+        "line2": "Over the years, we have collaborated with over 50 startups and businesses and supported their growth. The experience we have today is the result of those challenges and successes."
+      },
+      "values": [
+        {
+          "title": "User Focus",
+          "description": "Users are at the center of every design and development decision",
+          "color": "bg-green-500"
+        },
+        {
+          "title": "High Quality",
+          "description": "Quality standards are observed in every line of code",
+          "color": "bg-blue-500"
+        },
+        {
+          "title": "Transparency",
+          "description": "Honest and transparent communication with all clients",
+          "color": "bg-purple-500"
+        },
+        {
+          "title": "Continuous Learning",
+          "description": "Always learning and improving our processes",
+          "color": "bg-orange-500"
+        }
+      ],
+      "mission": {
+        "title": "Our Mission",
+        "description": "Building useful products with modern technologies"
+      }
+    },
+    "process": {
+      "badge": "How We Work",
+      "title": "Professional Work Process",
+      "description": "From initial idea to final product, each step is carried out with precision and expertise",
+      "flowLabel": "Full product development process",
+      "steps": [
+        {
+          "step": "1",
+          "title": "Discovery & Research",
+          "description": "Deep understanding of user needs and market analysis",
+          "icon": "Target",
+          "color": "from-blue-500 to-blue-600"
+        },
+        {
+          "step": "2",
+          "title": "Design & Prototyping",
+          "description": "Create wireframes, UI/UX design and interactive prototypes",
+          "icon": "Zap",
+          "color": "from-purple-500 to-purple-600"
+        },
+        {
+          "step": "3",
+          "title": "Development & Testing",
+          "description": "High-quality product development and extensive testing",
+          "icon": "Rocket",
+          "color": "from-green-500 to-green-600"
+        },
+        {
+          "step": "4",
+          "title": "Launch & Support",
+          "description": "Product launch and continuous support",
+          "icon": "Users",
+          "color": "from-orange-500 to-orange-600"
+        }
+      ]
+    },
+    "team": {
+      "title": "Meet Our Team",
+      "description": "Talented specialists who work every day to create amazing products",
+      "members": [
+        {
+          "id": 1,
+          "name": "Amir Heidari",
+          "role": "Client Programmer and UI/UX Designer, Product Designer",
+          "bio": "Specialized in designing and developing user interfaces and user experiences. Focused on creating beautiful, user-friendly, and functional digital products.",
+          "image": "/technical/amir.jpg",
+          "skills": ["React", "Node.js", "Product Strategy"],
+          "github": "https://github.com/mohammad",
+          "linkedin": "https://linkedin.com/in/mohammad",
+          "twitter": "https://twitter.com/mohammad",
+          "email": "mohammad@techstudio.com"
+        },
+        {
+          "id": 2,
+          "name": "Parsa Akbari",
+          "role": "Backend and Database Programmer",
+          "bio": "Specialized in server-side development and database management. Experienced in designing and optimizing databases for scalable applications.",
+          "image": "/technical/parsa.jpg",
+          "skills": ["Figma", "UX Research", "Design System"],
+          "github": "https://github.com/sara",
+          "linkedin": "https://linkedin.com/in/sara",
+          "twitter": "https://twitter.com/sara",
+          "email": "sara@techstudio.com"
+        },
+        {
+          "id": 3,
+          "name": "Mohammad Arbab",
+          "role": "Full Stack Programmer",
+          "bio": "Complete software developer proficient in both client-side and server-side technologies. Experienced in building applications from ground up.",
+          "image": "/technical/arbab.jpg",
+          "skills": ["TypeScript", "Next.js", "PostgreSQL"],
+          "github": "https://github.com/ali",
+          "linkedin": "https://linkedin.com/in/ali",
+          "twitter": "https://twitter.com/ali",
+          "email": "ali@techstudio.com"
+        },
+        {
+          "id": 4,
+          "name": "Rasoul Ghafouri",
+          "role": "AI Programmer and Flutter Developer",
+          "bio": "Specialized in developing AI applications and mobile applications with Flutter. Combines advanced skills in AI and mobile development.",
+          "image": "/technical/rasool.jpg",
+          "skills": ["Growth", "Analytics", "A/B Testing"],
+          "github": "https://github.com/fatemeh",
+          "linkedin": "https://linkedin.com/in/fatemeh",
+          "twitter": "https://twitter.com/fatemeh",
+          "email": "fatemeh@techstudio.com"
+        },
+        {
+          "id": 5,
+          "name": "Seyed Morteza Seyedi",
+          "role": "Flutter Programmer",
+          "bio": "Specialized developer of mobile applications with Flutter. Focused on creating high-performance cross-platform applications with excellent user experience.",
+          "image": "/technical/morteza.jpg",
+          "skills": ["AWS", "Docker", "Kubernetes"],
+          "github": "https://github.com/reza",
+          "linkedin": "https://linkedin.com/in/reza",
+          "twitter": "https://twitter.com/reza",
+          "email": "reza@techstudio.com"
+        },
+        {
+          "id": 6,
+          "name": "Mahdi Maleki",
+          "role": "Flutter Programmer and Tester",
+          "bio": "Flutter developer with expertise in testing and software quality assurance. Focused on delivering high-quality, error-free products.",
+          "image": "/technical/mahdi-maleki.jpg",
+          "skills": ["Product Management", "Agile", "User Research"],
+          "github": "https://github.com/zahra",
+          "linkedin": "https://linkedin.com/in/zahra",
+          "twitter": "https://twitter.com/zahra",
+          "email": "zahra@techstudio.com"
+        },
+        {
+          "id": 7,
+          "name": "Mahdi Mohammadi",
+          "role": "Full Stack Programmer",
+          "bio": "Complete software developer with experience in both front-end and back-end. Passionate about learning new technologies and solving complex challenges.",
+          "image": "/technical/titanic.jpg",
+          "skills": ["React", "TypeScript", "Animation"],
+          "github": "https://github.com/amir",
+          "linkedin": "https://linkedin.com/in/amir",
+          "twitter": "https://twitter.com/amir",
+          "email": "amir@techstudio.com"
+        },
+        {
+          "id": 8,
+          "name": "Javad Heidari",
+          "role": "Flutter Programmer",
+          "bio": "Specialized in developing mobile applications with Flutter. Focused on creating smooth and engaging user experiences on mobile devices.",
+          "image": "/technical/javad.jpg",
+          "skills": ["Node.js", "Python", "Microservices"],
+          "github": "https://github.com/nazanin",
+          "linkedin": "https://linkedin.com/in/nazanin",
+          "twitter": "https://twitter.com/nazanin",
+          "email": "nazanin@techstudio.com"
+        },
+        {
+          "id": 9,
+          "name": "Anita Akhoondzade",
+          "role": "Client Programmer and SEO Specialist",
+          "bio": "Specialized in client-side development and search engine optimization (SEO). Combines technical skills with marketing expertise to increase website visibility and performance.",
+          "image": "/technical/akhoondzade.jpg",
+          "skills": ["Security", "Penetration Testing", "Cryptography"],
+          "github": "https://github.com/mj",
+          "linkedin": "https://linkedin.com/in/mj",
+          "twitter": "https://twitter.com/mj",
+          "email": "mj@techstudio.com"
+        }
+      ]
+    },
+    "cta": {
+      "title": "Ready to collaborate with us?",
+      "description": "Let's create your next amazing product together",
+      "buttons": {
+        "startProject": "Start New Project",
+        "whatsapp": "Chat on Telegram"
+      },
+      "benefitsAriaLabel": "Benefits of working with us",
+      "benefits": [
+        {
+          "text": "Free consultation",
+          "icon": "🎯",
+          "color": "from-blue-500 to-cyan-500"
+        },
+        {
+          "text": "Expert analysis",
+          "icon": "🔍",
+          "color": "from-purple-500 to-pink-500"
+        },
+        {
+          "text": "Full support",
+          "icon": "🛡️",
+          "color": "from-green-500 to-emerald-500"
+        }
+      ]
+    }
+  },
+  "BlogPage": {
+    "header": {
+      "backButton": "Back to Home",
+      "badge": "Product Development Knowledge Hub",
+      "title": {
+        "line1": "Blog & Expert Resources",
+        "line2": "Up-to-date industry knowledge"
+      },
+      "description": "Expert articles, practical guides and case studies on product launches, growth and modern technologies",
+      "stats": [
+        {
+          "number": "3+",
+          "label": "Expert Articles",
+          "color": "text-blue-600"
+        },
+        {
+          "number": "2+",
+          "label": "Featured Articles",
+          "color": "text-purple-600"
+        },
+        {
+          "number": "1K+",
+          "label": "Monthly Readers",
+          "color": "text-green-600"
+        },
+        {
+          "number": "95%",
+          "label": "Reader Satisfaction",
+          "color": "text-orange-600"
+        }
+      ]
+    },
+    "search": {
+      "placeholder": "Search articles...",
+      "filters": {
+        "all": "All Content",
+        "mvp": "Product Launch",
+        "ux": "UX Design",
+        "development": "Development"
+      }
+    },
+    "featured": {
+      "title": "Featured Articles",
+      "description": "A selection of our best educational and expert content"
+    },
+    "allArticles": {
+      "title": "All Articles",
+      "description": "The full collection of guides and expert tutorials",
+      "loadMore": "Load more articles"
+    },
+    "newsletter": {
+      "badge": "Newsletter",
+      "title": "Stay Updated",
+      "description": "Receive the latest articles, guides and case studies directly to your email",
+      "placeholder": "Your email address",
+      "button": "Subscribe to Newsletter",
+      "note": "One expert article per week. No spam."
+    },
+    "cta": {
+      "title": "Ready to start your next project?",
+      "description": "Use our knowledge and experience to make your product successful",
+      "buttons": {
+        "consultation": "Free Consultation",
+        "whatsapp": "Chat on Telegram"
+      }
+    },
+    "backButton": "Back to Articles",
+    "authorLabel": "Author:",
+    "readTimeLabel": "Read time:",
+    "publishDateLabel": "Published:",
+    "finalNote": "🎯 Final Tip",
+    "finalMessage": "We hope this article was helpful. If you have questions or need consulting, we'd be happy to help.",
+    "shareButton": "Share",
+    "saveButton": "Save Article",
+    "featuredBadge": "Featured",
+    "clickToRead": "Click to read",
+    "articles": [
+      {
+        "id": "1",
+        "title": "Choosing a Tech Stack for Startups: 5 Critical Criteria",
+        "excerpt": "How to pick technologies that are both scalable and optimized for rapid development.",
+        "content": "Every startup begins with critical technical decisions, and choosing the right tech stack is one of the most crucial. Your technology choice not only affects development speed but also future growth, maintenance cost, hiring, and user satisfaction.\n\n    1. Scalability\n    Choosing a language or architecture that can grow with your user base is the top concern for any technical team. For example, Node.js with an event-driven architecture is suitable for high-traffic startups, while Django or Laravel can enable fast development for MVPs.\n\n    2. Developer Community and Support\n    Languages and frameworks with active communities reduce long-term development costs. Rich documentation, active forums, and learning resources help your team solve issues faster.\n\n    3. Initial Development Speed\n    In early stages, startups need to test hypotheses quickly. Frameworks like Next.js or Ruby on Rails allow you to ship with minimal code and maximum output faster.\n\n    4. Maintenance Costs\n    Simplifying infrastructure, choosing the right cloud services (like AWS or Vercel), and using automation tools help control long-term costs.\n\n    5. Security and Stability\n    User security must be a primary concern. Choosing secure frameworks and using security testing tools like OWASP ZAP can prevent major incidents.",
+        "category": "Development",
+        "readTime": "6 minutes",
+        "author": "Amir Hosseini",
+        "date": "1403/07/20",
+        "image": "/lz233-gqXzHQYdzuc-unsplash.jpg",
+        "tags": ["Technology", "Startup", "Development"],
+        "featured": true
+      },
+      {
+        "id": "2",
+        "title": "7 Golden Principles of UX Design for Digital Products",
+        "excerpt": "Fundamental principles that will transform your product's user experience.",
+        "content": "User experience (UX) design is at the heart of every successful digital product. A product that understands user needs and creates a positive experience will have greater market retention.\n\n    1. Know Your User\n    Without a clear understanding of user behavior and needs, UX design is meaningless. User research, in-depth interviews and A/B tests provide a real picture of users.\n\n    2. Simplicity\n    Users dislike complexity. Removing unnecessary elements and focusing on core functions makes the UX smooth and pleasant.\n\n    3. Visual Consistency\n    Applying consistent design principles in color, typography and layout gives users a sense of familiarity and trust. Design systems like Material Design or Ant Design are very helpful.\n\n    4. Effective Feedback\n    Every user action should have a response—from button clicks to input errors. Clear feedback strengthens the connection between user and system.\n\n    5. Accessibility\n    Your product should be usable by everyone—including people with disabilities. Following WCAG standards and considering color contrast and alt tags are essential.\n\n    6. Load Speed\n    No beautiful design succeeds without fast performance. Optimizing images and removing unnecessary scripts are basic UX best practices.\n\n    7. Test and Iterate\n    UX design is an ongoing process. After each stage, collect user feedback and analytics to refine and improve the design.",
+        "category": "UX Design",
+        "readTime": "8 minutes",
+        "author": "Sara Mohammadi",
+        "date": "1403/07/18",
+        "image": "/lz233-gqXzHQYdzuc-unsplash.jpg",
+        "tags": ["UX", "Design", "Product"],
+        "featured": true
+      },
+      {
+        "id": "3",
+        "title": "From Idea to MVP: A 4-Week Roadmap",
+        "excerpt": "Practical steps to turn an idea into a minimum viable product in 30 days.",
+        "content": "Many startups remain stuck at the idea stage because they don't know how to convert it into a marketable product. This article presents a four-week roadmap for building an MVP.\n\n    Week 1: Idea Validation\n    Before writing any code, ensure the problem you solve is real. Conduct user interviews, surveys and competitor analysis to validate the market need.\n\n    Week 2: Design & Prototyping\n    Create wireframes and prototypes. Tools like Figma or Sketch help you test the look and experience before actual development.\n\n    Week 3: MVP Development\n    Build a baseline product with only core features. Use fast development frameworks like Next.js or Laravel. Focus on the core functionality, not visual details.\n\n    Week 4: Testing, Feedback & Initial Launch\n    Release the MVP to a small test community. Collect feedback, fix bugs, and track initial metrics like conversion rate or session time.\n\n    By the end of the month, you will have a real product to show investors and early users, clarifying the path for future growth.",
+        "category": "Product Launch",
+        "readTime": "10 minutes",
+        "author": "Reza Karimi",
+        "date": "1403/07/15",
+        "image": "/lz233-gqXzHQYdzuc-unsplash.jpg",
+        "tags": ["MVP", "Startup", "Launch"],
+        "featured": false
+      }
+    ]
+  },
+  "ContactPage": {
+    "Metadata": {
+      "title": "Contact TechStudio | Free Consultation & Contact Methods",
+      "description": "Contact the TechStudio expert team - free startup consultation, schedule online meeting, Telegram, phone and email. 24/7 response for software projects",
+      "keywords": "contact TechStudio, free consultation, schedule meeting, Telegram, phone contact, email, contact methods",
+      "ogTitle": "Contact TechStudio | Free Consultation",
+      "ogDescription": "Various ways to reach the TechStudio expert team - free consultation"
+    },
+    "Header": {
+      "backButton": "Back to Home",
+      "title": "Contact Us",
+      "subtitle": "We are here to help you turn your idea into reality.",
+      "subtitleLine2": "There are several ways to start the conversation."
+    },
+    "ContactForm": {
+      "title": "Send a Quick Message",
+      "description": "Have a question or project? We'll reply within 24 hours.",
+      "fields": {
+        "name": "Full Name",
+        "namePlaceholder": "Your name",
+        "email": "Email",
+        "emailPlaceholder": "[email@example.com](mailto:email@example.com)",
+        "company": "Company (optional)",
+        "companyPlaceholder": "Company name",
+        "message": "Your Message",
+        "messagePlaceholder": "Describe your project or question..."
+      },
+      "submitButton": "Send Message"
+    },
+    "BookingSection": {
+      "title": "Book a Consultation",
+      "description": "A free 30-minute session with our experts",
+      "methods": {
+        "calendar": {
+          "title": "Book via Google Calendar",
+          "subtitle": "Choose a convenient time",
+          "button": "Open Google Calendar"
+        },
+        "meet": {
+          "title": "Direct Google Meet Link",
+          "subtitle": "For immediate sessions",
+          "button": "Join Meeting"
+        },
+        "whatsapp": {
+          "title": "Coordination via Telegram",
+          "subtitle": "To set a preferred time",
+          "button": "Chat on Telegram"
+        }
+      },
+      "quickInfo": {
+        "title": "Quick Consultation",
+        "description": "Reply within 2 hours • 24/7 support • Free expert consultation"
+      }
+    },
+    "DirectChat": {
+      "title": "Direct Chat",
+      "description": "Use these options for instant answers and short questions.",
+      "whatsappCTA": {
+        "title": "Chat on Telegram",
+        "description": "For quick and instant questions, reach us on Telegram.",
+        "availability": "24/7 response",
+        "button": "Start Telegram Chat"
+      },
+      "contactInfo": {
+        "title": "Other Contact Methods",
+        "phone": {
+          "label": "Direct Phone",
+          "value": "+989152399231"
+        },
+        "email": {
+          "label": "Email",
+          "value": "[hello@techstudio.com](mailto:hello@techstudio.com)"
+        },
+        "address": {
+          "label": "Office Address",
+          "value": "Mashhad, Saadat Abad"
+        }
+      },
+      "socialMedia": {
+        "title": "Social Networks",
+        "linkedin": "LinkedIn",
+        "twitter": "Twitter",
+        "instagram": "Instagram"
+      }
+    },
+    "BottomCTA": {
+      "title": "Ready to start your project?",
+      "description": "Contact us today and book a free consultation for your startup.",
+      "buttons": {
+        "portfolio": "View Portfolio",
+        "consultation": "Book Consultation"
+      }
+    }
+  },
+  "PortfolioPage": {
+    "Metadata": {
+      "title": "TechStudio Portfolio - Software & Startup Projects",
+      "description": "Professional TechStudio portfolios in app, web, mobile and startup launches. Explore successful projects and measurable results",
+      "keywords": "portfolio, case studies, software development, startup, mobile app, web app, successful projects",
+      "ogTitle": "TechStudio Portfolio - Successful Projects",
+      "ogDescription": "Browse successful software development and startup launch projects"
+    },
+    "Header": {
+      "backButton": "Back to Home",
+      "badge": "Professional Portfolios",
+      "title": "Our Projects",
+      "subtitle": "Success Stories",
+      "description": "Projects we built with passion and expertise. Every line of code tells a story of solved challenges and achieved goals.",
+      "stats": [
+        {
+          "number": "{count}+",
+          "label": "Successful Projects",
+          "color": "text-blue-600"
+        },
+        {
+          "number": "12+",
+          "label": "Different Industries",
+          "color": "text-purple-600"
+        },
+        {
+          "number": "98%",
+          "label": "Customer Satisfaction",
+          "color": "text-green-600"
+        },
+        { "number": "50K+", "label": "End Users", "color": "text-orange-600" }
+      ]
+    },
+    "Filters": {
+      "searchPlaceholder": "Search projects...",
+      "categories": {
+        "all": "All Projects",
+        "fullstack": "Fullstack",
+        "webapp": "Web App",
+        "mobile": "Mobile",
+        "datascience": "Data Science"
+      }
+    },
+    "Projects": {
+      "loadMore": "Load more projects",
+      "ariaLabels": {
+        "list": "Projects list",
+        "item": "Project"
+      }
+    },
+    "CTA": {
+      "title": "Your Next Project?",
+      "description": "Let us write the next success story together",
+      "buttons": {
+        "consultation": "Request Free Consultation",
+        "whatsapp": "Chat on Telegram"
+      },
+      "benefits": [
+        { "text": "Free requirements analysis", "icon": "🎯" },
+        { "text": "Proposal and scheduling", "icon": "⚡" },
+        { "text": "Execution quality guarantee", "icon": "🛡️" }
+      ]
+    }
+  },
+  "ProjectsData": {
+    "featured": [
+      {
+        "id": 1,
+        "title": "Mehrab Comprehensive Customer Services System",
+        "description": "An integrated platform for managing customer services for provincial water organizations",
+        "challenge": "Need for a unified system to manage 15,000 users across different provinces with advanced reporting and data analysis capabilities",
+        "solution": "Developed a comprehensive system with modern microservice architecture, advanced UI and real-time reporting for optimized customer service management",
+        "results": [
+          "Support for 15,000 active users in the system",
+          "60% reduction in request processing time",
+          "40% increase in customer satisfaction",
+          "70% improvement in reporting and data accuracy"
+        ],
+        "tech": [
+          "Next.js",
+          "TypeScript",
+          "React",
+          "Node.js",
+          "PostgreSQL",
+          "Redis",
+          "Docker",
+          "Kubernetes",
+          "Microservices",
+          "Tailwind CSS",
+          "Shadcn/ui"
+        ],
+        "image": "/Cartable2.png",
+        "link": "/portfolio/mehrab",
+        "category": "fullstack",
+        "duration": "6 months",
+        "teamSize": "8 people",
+        "client": "Provincial water organizations",
+        "status": "Completed and in production"
+      },
+      {
+        "id": 2,
+        "title": "Hamavard Comprehensive Sports Platform",
+        "description": "A complete digital ecosystem to transform the country's sports industry",
+        "challenge": "Lack of a unified platform to manage the entire sports lifecycle including federations, athletes, club owners and revenue systems",
+        "solution": "Designed and developed a comprehensive sports ecosystem with club management, facility booking, online store, financial system and advanced auditing",
+        "results": [
+          "Full coverage of the sports management lifecycle",
+          "Created a sustainable revenue system for stakeholders",
+          "50% reduction in club operational costs",
+          "30% increase in athlete engagement with the platform"
+        ],
+        "tech": [
+          "Next.js",
+          "React",
+          "Flutter",
+          "ASP.NET Core",
+          "SQL Server",
+          "Redis",
+          "SignalR",
+          "Docker",
+          "Microservices Architecture"
+        ],
+        "image": "/hamavard.jpg",
+        "link": "/portfolio/hamavard",
+        "category": "fullstack",
+        "duration": "4 months",
+        "teamSize": "6 people",
+        "client": "Hamavard sports startup",
+        "status": "Development completed and ready to launch"
+      },
+      {
+        "id": 3,
+        "title": "Kasbran Automotive Service Platform",
+        "description": "A comprehensive car service management system for mechanics and car owners",
+        "challenge": "No unified platform for managing customers, service records, auditing and reporting in the automotive service industry",
+        "solution": "Implemented an intelligent platform with customer management, service tracking, advanced auditing and real-time reporting to improve service quality",
+        "results": [
+          "Easier management of customers and services",
+          "40% reduction in auditing errors",
+          "25% increase in customer satisfaction",
+          "35% optimization of mechanics' workflows"
+        ],
+        "tech": [
+          "Flutter",
+          "React",
+          "Next.js",
+          "ASP.NET Core",
+          "SQL Server",
+          "Redis",
+          "Firebase",
+          "Docker"
+        ],
+        "image": "/kasbrun.jpg",
+        "link": "/portfolio/kasbran",
+        "category": "fullstack",
+        "duration": "5 months",
+        "teamSize": "5 people",
+        "client": "Kasbran automotive services startup",
+        "status": "Warm testing and preparation for launch"
+      },
+      {
+        "id": 4,
+        "title": "StudyLoop Online Learning Platform",
+        "description": "Advanced LMS platform for international online education",
+        "challenge": "Need to design a modern and user-friendly UI for a complex online learning system supporting diverse courses",
+        "solution": "Professional UX/UI design focused on optimized user experience, intuitive navigation system and responsive UI across devices",
+        "results": [
+          "50% improvement in user experience compared to previous version",
+          "30% reduction in onboarding time for new users",
+          "25% increase in user engagement with educational content",
+          "95% user satisfaction with the new design"
+        ],
+        "tech": [
+          "Figma",
+          "Adobe XD",
+          "Prototyping",
+          "User Research",
+          "UI/UX Design",
+          "Design System"
+        ],
+        "image": "/studyloop2.png",
+        "link": "/portfolio/studyloop",
+        "category": "uiux",
+        "duration": "2 months",
+        "teamSize": "2 people",
+        "client": "International online education project",
+        "status": "Design completed and handed over to development team"
+      }
+    ]
+  },
+  "ConsultingPage": {
+    "Metadata": {
+      "title": "Startup Technical Consulting | Expert Launch & Growth Consulting",
+      "description": "Specialized technical consulting for startups - market analysis, strategic planning, fundraising and product development. From idea to execution with TechStudio experts",
+      "keywords": "startup consulting, technical consulting, launch consulting, fundraising, market analysis, product development, strategic plan",
+      "ogTitle": "Technical Consulting for Startups | TechStudio",
+      "ogDescription": "Expert consulting for launching and growing your startup - from idea to execution"
+    },
+    "Header": {
+      "backButton": "Back to Home",
+      "badge": "Specialized Service",
+      "title": "Startup Technical Consulting",
+      "description": "Specialized consulting to launch and grow your startup. From idea to execution, we are with you."
+    },
+    "ConsultingAreas": {
+      "title": "Consulting Areas",
+      "areas": [
+        {
+          "title": "Market & Competitor Analysis",
+          "description": "In-depth market analysis and competitor research for success",
+          "features": [
+            "SWOT analysis",
+            "Opportunity identification",
+            "Competitor review"
+          ]
+        },
+        {
+          "title": "Strategic Planning",
+          "description": "Create a roadmap and strategic plan for startup growth",
+          "features": ["Product roadmap", "Growth strategy", "Operational plan"]
+        },
+        {
+          "title": "Fundraising",
+          "description": "Consulting for fundraising and investor pitching",
+          "features": [
+            "Pitch deck preparation",
+            "Valuation",
+            "Investor negotiation"
+          ]
+        },
+        {
+          "title": "Product Development",
+          "description": "Technical consulting for product development and optimization",
+          "features": [
+            "Technical architecture",
+            "Technology selection",
+            "Performance optimization"
+          ]
+        }
+      ]
+    },
+    "Benefits": {
+      "title": "Benefits of Technical Consulting",
+      "description": "Technical consulting helps startups significantly increase their chances of success",
+      "items": [
+        {
+          "title": "Time Savings",
+          "description": "Reduce development time by choosing optimal solutions"
+        },
+        {
+          "title": "Risk Reduction",
+          "description": "Avoid costly mistakes on the growth path"
+        },
+        {
+          "title": "Accelerated Growth",
+          "description": "Achieve goals faster"
+        },
+        {
+          "title": "Added Value",
+          "description": "Increase chance of success and fundraising"
+        }
+      ]
+    },
+    "Stats": {
+      "title": "Success Metrics",
+      "items": [
+        { "number": "50+", "label": "Successful Startups" },
+        { "number": "85%", "label": "Satisfaction Rate" },
+        { "number": "2x", "label": "Growth Acceleration" },
+        { "number": "100M+", "label": "Funds Raised" }
+      ]
+    },
+    "CTA": {
+      "title": "Get a Free Consultation",
+      "description": "Contact us for a free consultation and initial analysis of your startup.",
+      "buttons": {
+        "consultation": "Request Free Consultation",
+        "booking": "Book a Consultation"
+      },
+      "benefits": [
+        { "text": "30-minute free consultation", "icon": "✓" },
+        { "text": "Expert startup analysis", "icon": "🔍" },
+        { "text": "Practical recommendations", "icon": "💡" }
+      ]
+    }
+  },
+  "DesignPage": {
+    "Metadata": {
+      "title": "Professional UI/UX Design | Interface & Experience Design | TechStudio",
+      "description": "Professional UI/UX design with 200+ successful projects - 40% increase in engagement, responsive design, interactive prototyping. Free design consultation",
+      "keywords": "UI/UX design, interface design, user experience design, website design, app design, responsive design, prototyping",
+      "ogTitle": "Professional UI/UX Design | TechStudio",
+      "ogDescription": "Professional UI/UX and interface design for digital products"
+    },
+    "Header": {
+      "backButton": "Back to Home",
+      "badge": "Specialized Service",
+      "title": "UI/UX Design",
+      "description": "Professional UI/UX design that increases user engagement and satisfaction with your product."
+    },
+    "Stats": {
+      "title": "Design Metrics",
+      "items": [
+        { "number": "200+", "label": "Design Projects" },
+        { "number": "98%", "label": "Customer Satisfaction" },
+        { "number": "40%", "label": "Engagement Increase" },
+        { "number": "24h", "label": "Fast Delivery" }
+      ]
+    },
+    "Services": {
+      "title": "Design Services",
+      "items": [
+        {
+          "title": "User Interface (UI) Design",
+          "description": "Attractive and visual design for your product",
+          "features": [
+            "Modern & minimal design",
+            "Design principles adherence",
+            "Professional color schemes",
+            "Proper typography"
+          ]
+        },
+        {
+          "title": "User Experience (UX) Design",
+          "description": "Optimize user journeys and increase satisfaction",
+          "features": [
+            "User research",
+            "Wireframing",
+            "Usability testing",
+            "Behavior analysis"
+          ]
+        },
+        {
+          "title": "Responsive Design",
+          "description": "Excellent appearance across all devices",
+          "features": [
+            "Mobile compatibility",
+            "Tablet optimization",
+            "Consistent experience",
+            "Adaptive Design"
+          ]
+        },
+        {
+          "title": "Interactive Prototyping",
+          "description": "Simulate product before development",
+          "features": [
+            "Clickable prototypes",
+            "Realistic simulation",
+            "Rapid feedback",
+            "Usability testing"
+          ]
+        }
+      ]
+    },
+    "Process": {
+      "title": "Our Design Process",
+      "description": "From idea to final design in 4 structured steps",
+      "steps": [
+        {
+          "step": "1",
+          "title": "Research & Analysis",
+          "description": "Understand user and business needs"
+        },
+        {
+          "step": "2",
+          "title": "Wireframing",
+          "description": "Layout structure and user flows"
+        },
+        {
+          "step": "3",
+          "title": "Visual Design",
+          "description": "Implement a beautiful and user-friendly interface"
+        },
+        {
+          "step": "4",
+          "title": "Testing & Delivery",
+          "description": "Final testing and delivery of design files"
+        }
+      ]
+    },
+    "CTA": {
+      "title": "Custom Design for Your Product",
+      "description": "Contact us for a free consultation and start your custom design project.",
+      "buttons": {
+        "consultation": "Request Design Consultation",
+        "portfolio": "View Design Portfolio"
+      },
+      "benefits": [
+        { "text": "Free design consultation", "icon": "🎨" },
+        { "text": "Competitor & market analysis", "icon": "🔍" },
+        { "text": "Post-delivery support", "icon": "🌟" }
+      ]
+    }
+  },
+  "MVPPage": {
+    "Metadata": {
+      "title": "MVP Development | Minimum Viable Product in 4-8 Weeks | TechStudio",
+      "description": "Professional MVP development with 90% cost savings - delivery in 4-8 weeks, market validation, testing with real users. Free consultation for MVP development",
+      "keywords": "MVP development, minimum viable product, build MVP, startup launch, idea validation, rapid development",
+      "ogTitle": "MVP Development | TechStudio - 4-8 Week Delivery",
+      "ogDescription": "Professional MVP development with 90% cost saving and fast delivery"
+    },
+    "Header": {
+      "backButton": "Back to Home",
+      "badge": "Specialized Service",
+      "title": "MVP Development",
+      "description": "Develop a Minimum Viable Product (MVP) quickly and cost-effectively to test your idea in the real market."
+    },
+    "WhatIsMVP": {
+      "title": "What is an MVP?",
+      "description": "An MVP (Minimum Viable Product) is an early version of a new product designed to gather the maximum amount of validated learning about customers with the least effort. This approach helps you validate your idea before major investments."
+    },
+    "Stats": {
+      "title": "MVP Development Stats",
+      "items": [
+        { "number": "4-8", "label": "Weeks to Deliver" },
+        { "number": "90%", "label": "Cost Savings" },
+        { "number": "50+", "label": "Successful MVPs" },
+        { "number": "85%", "label": "Customer Satisfaction" }
+      ]
+    },
+    "Features": {
+      "title": "Benefits of Developing an MVP",
+      "items": [
+        {
+          "title": "Fast Delivery",
+          "description": "Deliver MVP in 4-8 weeks with high quality",
+          "benefits": [
+            "Accelerated development",
+            "Quick market launch",
+            "Time savings"
+          ]
+        },
+        {
+          "title": "Cost Efficiency",
+          "description": "Reduce development cost by 90% with MVP",
+          "benefits": ["Optimized cost", "Faster ROI", "Economical model"]
+        },
+        {
+          "title": "Market Validation",
+          "description": "Test the idea with real users before major investment",
+          "benefits": [
+            "Real feedback",
+            "Idea validation",
+            "Market risk reduction"
+          ]
+        },
+        {
+          "title": "Focus on Core",
+          "description": "Develop only essential, value-driving features",
+          "benefits": ["Strategic focus", "Direct value", "User-centered"]
+        }
+      ]
+    },
+    "Process": {
+      "title": "MVP Development Process",
+      "description": "From idea to product in 4 simple and efficient steps",
+      "steps": [
+        {
+          "step": "1",
+          "title": "Idea & Market Analysis",
+          "description": "Review idea and identify core features"
+        },
+        {
+          "step": "2",
+          "title": "MVP Design",
+          "description": "Define minimum deliverable features"
+        },
+        {
+          "step": "3",
+          "title": "Development & Implementation",
+          "description": "Rapid development focused on core functions"
+        },
+        {
+          "step": "4",
+          "title": "Testing & Release",
+          "description": "Test with real users and collect feedback"
+        }
+      ]
+    },
+    "CTA": {
+      "title": "Ready to build your MVP?",
+      "description": "Contact us today and get a free MVP development consultation.",
+      "buttons": {
+        "consultation": "Request Free Consultation",
+        "portfolio": "View MVP Examples"
+      },
+      "benefits": [
+        { "text": "30-minute free consultation", "icon": "✓" },
+        { "text": "Expert idea analysis", "icon": "🔍" },
+        { "text": "Time and cost estimation", "icon": "💎" }
+      ]
+    }
+  },
+  "WebDevelopmentPage": {
+    "Metadata": {
+      "title": "Web Application Development | Professional Engineering & Programming | TechStudio",
+      "description": "Professional web application development with React.js, Next.js, Node.js - modern design, SEO-friendly, high performance. Free web development consultation",
+      "keywords": "web application development, web programming, website design, React.js, Next.js, Node.js, front-end development, back-end development",
+      "ogTitle": "Professional Web Application Development | TechStudio",
+      "ogDescription": "Build modern web applications with the latest technologies - free consultation"
+    },
+    "Header": {
+      "backButton": "Back to Home",
+      "badge": "Specialized Service",
+      "title": "Web Application Development",
+      "description": "Develop modern, fast web applications using the latest technologies to grow your business."
+    },
+    "Services": {
+      "title": "Our Specialized Services",
+      "description": "Comprehensive software development solutions for your digital success",
+      "items": [
+        {
+          "title": "Web Application Development",
+          "description": "Building modern, high-speed web applications",
+          "features": ["SPA & PWA", "SEO Friendly", "Modern UI"]
+        },
+        {
+          "title": "Back-end Development",
+          "description": "Implementing powerful and secure services",
+          "features": ["API Development", "Microservices", "Database Design"]
+        },
+        {
+          "title": "Security & Optimization",
+          "description": "Ensuring security and high performance",
+          "features": ["Security Audit", "Performance Optimization", "CI/CD"]
+        }
+      ]
+    },
+    "Stats": {
+      "title": "Web Development Metrics",
+      "items": [
+        { "number": "100+", "label": "Successful Projects" },
+        { "number": "99.9%", "label": "Uptime" },
+        { "number": "50%", "label": "Time Savings" },
+        { "number": "4.9/5", "label": "Customer Satisfaction" }
+      ]
+    },
+    "Technologies": {
+      "title": "Technologies We Use",
+      "description": "We use the most modern and up-to-date technologies to build your product",
+      "categories": [
+        {
+          "category": "Frontend",
+          "items": [
+            "React.js",
+            "Next.js",
+            "TypeScript",
+            "Tailwind CSS",
+            "Vue.js",
+            "Svelte"
+          ]
+        },
+        {
+          "category": "Backend",
+          "items": [
+            "Node.js",
+            "Python",
+            "PostgreSQL",
+            "MongoDB",
+            "Redis",
+            "Docker"
+          ]
+        },
+        {
+          "category": "Mobile",
+          "items": [
+            "React Native",
+            "Flutter",
+            "PWA",
+            "iOS/Android",
+            "Expo",
+            "Firebase"
+          ]
+        }
+      ]
+    },
+    "CTA": {
+      "title": "Start your development project",
+      "description": "Contact us for a free consultation and project estimate.",
+      "buttons": {
+        "consultation": "Request Free Consultation",
+        "portfolio": "View Sample Projects"
+      },
+      "benefits": [
+        { "text": "Specialized free consultation", "icon": "🎯" },
+        { "text": "Accurate time & cost estimates", "icon": "💰" },
+        { "text": "6 months free support", "icon": "🛡️" }
+      ]
+    }
+  }
+}
